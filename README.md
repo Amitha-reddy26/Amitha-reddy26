@@ -7,7 +7,7 @@ I enjoy working with data, building machine learning models, and developing prac
 ## About Me
 
 - Master's in Data Science at NJIT
-- AI Analyst Intern at PMCS Services
+- Experience as anAI Analyst Intern at PMCS Services
 - Interested in Artificial Intelligence, Machine Learning, and Data Science
 - Currently expanding my skills in AI development and data engineering
 
