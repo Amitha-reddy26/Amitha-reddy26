@@ -1,6 +1,6 @@
 # Hi, I'm Amitha Reddy Basu 👋
 
-I'm a Master's student in Data Science at the New Jersey Institute of Technology (NJIT), with experience in AI, machine learning, data analytics, and database development.
+I'm a recent Master's graduate in Data Science at the New Jersey Institute of Technology (NJIT), with experience in AI, machine learning, data analytics, and database development.
 
 I enjoy working with data, building machine learning models, and developing practical solutions to real-world problems.
 
