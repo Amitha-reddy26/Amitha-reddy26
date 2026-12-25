@@ -43,6 +43,11 @@ Developed a MySQL-based e-commerce system with a Python CLI, order processing, i
 
 [View Project](https://github.com/Amitha-reddy26/Online-Computer-Store-)
 
+### Healthcare Chatbot and Voicebot
+
+Developed a healthcare information chatbot using Natural Language Processing (NLP), Naive Bayes classification, and the Web Speech API to support text and voice interactions for elderly users and individuals with limited literacy.
+
+[View Project](https://github.com/Amitha-reddy26/healthcare-chatbot-voicebot) | [Live Demo](https://amitha-reddy26.github.io/healthcare-chatbot-voicebot/)
 ## Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/amitha-reddy-basu-8bb544268/) |
