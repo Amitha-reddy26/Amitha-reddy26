@@ -48,6 +48,13 @@ Developed a MySQL-based e-commerce system with a Python CLI, order processing, i
 Developed a healthcare information chatbot using Natural Language Processing (NLP), Naive Bayes classification, and the Web Speech API to support text and voice interactions for elderly users and individuals with limited literacy.
 
 [View Project](https://github.com/Amitha-reddy26/healthcare-chatbot-voicebot) | [Live Demo](https://amitha-reddy26.github.io/healthcare-chatbot-voicebot/)
+
+### Smart Infant Monitoring System Using IoT
+
+Developed an IoT motion monitoring prototype using ESP32, MPU6050, and Arduino C++ for gesture recognition and fall pattern detection. Built an interactive dashboard with simulated sensor readings, dynamic graphs, and activity alerts.
+
+[View Project](https://github.com/Amitha-reddy26/Monitoring-System-for-Physically-Handicapped-Infants-Using-IOT-/) | [Live Demo](https://amitha-reddy26.github.io/Monitoring-System-for-Physically-Handicapped-Infants-Using-IOT-/)
+
 ## Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/amitha-reddy-basu-8bb544268/) |
