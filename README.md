@@ -55,6 +55,12 @@ Developed an IoT motion monitoring prototype using ESP32, MPU6050, and Arduino C
 
 [View Project](https://github.com/Amitha-reddy26/Monitoring-System-for-Physically-Handicapped-Infants-Using-IOT-/) | [Live Demo](https://amitha-reddy26.github.io/Monitoring-System-for-Physically-Handicapped-Infants-Using-IOT-/)
 
+### Responsive Blog Application
+
+Developed a full-stack responsive blogging platform using Python, Flask, SQLite, HTML, CSS, and JavaScript. Implemented user authentication, CRUD operations, article search, category filtering, and an author dashboard with session management and CSRF protection.
+
+[View Project](https://github.com/Amitha-reddy26/responsive-blog-application)
+
 ## Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/amitha-reddy-basu-8bb544268/) |
